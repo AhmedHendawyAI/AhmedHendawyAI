@@ -2,10 +2,10 @@
 
 # Hi, I'm Ahmed Hendawy 👋
 
-### Mobile & Web Developer · Motion Designer · E-commerce Specialist
+### Mobile & Web Developer · Software Builder · Motion Designer
 
-I build **Arabic-first mobile apps, online stores and promo videos** for brands in Egypt and Saudi Arabia,
-and I run their marketplace accounts and ads on **Amazon, Noon and Jumia**.
+I build **Arabic-first mobile apps, online stores, websites, desktop software and promo videos**
+for brands and companies in Egypt and Saudi Arabia.
 
 📍 Cairo, Egypt · 🏢 Founder of **DIMA Digital Studio** · 💬 Open for freelance projects
 
@@ -25,7 +25,7 @@ and I run their marketplace accounts and ads on **Amazon, Noon and Jumia**.
 |---|---|
 | 📱 **Mobile apps** | Android and iPhone store apps with React Native / Expo, connected to WooCommerce, Arabic RTL + English |
 | 🛒 **Online stores** | WordPress / WooCommerce stores: design, checkout, shipping rules, offers and banners |
-| 📈 **Ads & tracking** | Google Ads, Google Tag Manager, GA4 purchase tracking, Amazon Sponsored Ads (ACOS control) |
+| 🖥️ **Desktop software** | Custom programs for businesses: cashier / POS, accounting and inventory, learning platforms, company management systems |
 | 🎬 **Video & motion** | Product promo Reels, kinetic typography, 2D explainers and animated films, made with code and AI |
 | 🤖 **AI workflows** | Claude for code and design, ElevenLabs for Arabic voiceovers |
 
@@ -62,7 +62,7 @@ and I run their marketplace accounts and ads on **Amazon, Noon and Jumia**.
 ## 🛠️ Open-source projects
 
 - 🎙️ [**arabic-voice-ready**](https://github.com/a7aadly1987-hub/arabic-voice-ready): Agent Skill + zero-dependency CLI that makes Arabic (Egyptian / MSA) voiceovers sound right in ElevenLabs & TTS: numbers, prices, dates, loanwords
-- [**E-commerce Profit Calculator**](https://github.com/a7aadly1987-hub/ecommerce-profit-calculator): Python tool for profit, margin, ROI and break-even price on Amazon, Noon and Jumia
+- [**E-commerce Profit Calculator**](https://github.com/a7aadly1987-hub/ecommerce-profit-calculator): Python tool for profit, margin, ROI and break-even price for online sellers
 - [**Claude Prompts Page**](https://a7aadly1987-hub.github.io/claude/): my collection of practical AI prompts
 
 ## 🧰 Tech stack
@@ -77,12 +77,9 @@ and I run their marketplace accounts and ads on **Amazon, Noon and Jumia**.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Stores & marketing**<br>
+**Stores & websites**<br>
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
-![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white)
-![Google Tag Manager](https://img.shields.io/badge/Tag_Manager-246FDB?style=for-the-badge&logo=googletagmanager&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/GA4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
 
 **Video & AI**<br>
 ![Motion Graphics](https://img.shields.io/badge/Motion_Graphics-7C5CFF?style=for-the-badge)
@@ -90,20 +87,15 @@ and I run their marketplace accounts and ads on **Amazon, Noon and Jumia**.
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge)
 
-**Marketplaces**<br>
-![Amazon](https://img.shields.io/badge/Amazon_Seller_&_Ads-FF9900?style=for-the-badge&logo=amazon&logoColor=white)
-![Noon](https://img.shields.io/badge/Noon-FEEE00?style=for-the-badge&logoColor=black)
-![Jumia](https://img.shields.io/badge/Jumia-F68B1E?style=for-the-badge)
-
 ## 💡 A bit more about me
 
 - ⚖️ Lawyer by background, which helps me understand business, contracts and clients
 - 🇪🇬 Every app and store I build is **Arabic-first**: right-to-left layouts, Arabic search, Egyptian voiceovers
-- 🤝 Looking to collaborate on **e-commerce apps, Arabic UI and product video** projects
+- 🤝 Looking to collaborate on **store apps, business software, Arabic UI and product video** projects
 
 <div align="center">
 
-**Need an app, a store or a promo video?** → [Message me on WhatsApp](https://wa.me/201202028373)
+**Need an app, a store, a program or a promo video?** → [Message me on WhatsApp](https://wa.me/201202028373)
 
 ![Profile views](https://komarev.com/ghpvc/?username=a7aadly1987-hub&style=flat-square&color=7C5CFF)
 
