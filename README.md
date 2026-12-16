@@ -68,6 +68,7 @@ for brands and companies in Egypt and Saudi Arabia.
 - 🎙️ [**arabic-voice-ready**](https://github.com/a7aadly1987-hub/arabic-voice-ready): Agent Skill + zero-dependency CLI that makes Arabic (Egyptian / MSA) voiceovers sound right in ElevenLabs & TTS: numbers, prices, dates, loanwords
 - 🧒 [**arabic-kids-apps**](https://github.com/a7aadly1987-hub/arabic-kids-apps): six tiny offline Arabic learning apps for kids, each APK under 50 KB
 - 📄 [**arabic-landing-page**](https://github.com/a7aadly1987-hub/arabic-landing-page): free Arabic RTL landing page templates, each with the Claude prompt that builds it
+- 🛍️ [**arabic-woocommerce-expo-store**](https://github.com/a7aadly1987-hub/arabic-woocommerce-expo-store): Arabic RTL mobile store template for WooCommerce (Expo Router): categories, search, cart, cash-on-delivery checkout via the Store API
 - 💰 [**E-commerce Profit Calculator**](https://github.com/a7aadly1987-hub/ecommerce-profit-calculator): Python tool for profit, margin, ROI and break-even price for online sellers
 - 💡 [**Claude Prompts Page**](https://a7aadly1987-hub.github.io/claude/): my collection of practical AI prompts
 
