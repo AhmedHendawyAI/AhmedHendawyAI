@@ -63,6 +63,7 @@ for brands and companies in Egypt and Saudi Arabia.
 ## 🛠️ Open-source projects
 
 - 🛒 [**amazon-ads-mena-skill**](https://github.com/a7aadly1987-hub/amazon-ads-mena-skill): Claude skill that runs Amazon Ads for amazon.eg / .sa / .ae sellers: search-term harvesting, Arabic + English negatives, ACoS-capped budgets, deal pricing per ASIN
+- 🟡 [**noon-ads-skill**](https://github.com/a7aadly1987-hub/noon-ads-skill): Claude skill for noon Ads (noon.com UAE / KSA / Egypt): first-price bid math, bidding modes, target harvesting, Arabic + English negatives, budget moves
 - 🎙️ [**arabic-voice-ready**](https://github.com/a7aadly1987-hub/arabic-voice-ready): Agent Skill + zero-dependency CLI that makes Arabic (Egyptian / MSA) voiceovers sound right in ElevenLabs & TTS: numbers, prices, dates, loanwords
 - 🧒 [**arabic-kids-apps**](https://github.com/a7aadly1987-hub/arabic-kids-apps): six tiny offline Arabic learning apps for kids, each APK under 50 KB
 - 📄 [**arabic-landing-page**](https://github.com/a7aadly1987-hub/arabic-landing-page): free Arabic RTL landing page templates, each with the Claude prompt that builds it
