@@ -10,8 +10,12 @@ for brands and companies in Egypt and Saudi Arabia.
 📍 Cairo, Egypt · 🏢 Founder of **DIMA Digital Studio** · 💬 Open for freelance projects
 
 [![Website](https://img.shields.io/badge/Website-dimadstudio.com-7B5CFF?style=flat-square&logo=googlechrome&logoColor=white)](https://dimadstudio.com/)
+[![About me](https://img.shields.io/badge/About_me-dimadstudio.com%2Fahmed--hendawy-5A3FF0?style=flat-square)](https://dimadstudio.com/ahmed-hendawy/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-adly-hendawy/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Pinterest-E60023?style=flat-square&logo=pinterest&logoColor=white)](https://www.pinterest.com/ahmedhendawydev/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@AhmedHendawyAI)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/AhmedHendawyAI/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ahmedhendawyai/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/201202028373)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:a7aadly1987@gmail.com)
 
