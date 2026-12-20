@@ -66,15 +66,15 @@ for brands and companies in Egypt and Saudi Arabia.
 
 ## 🛠️ Open-source projects
 
-- 🛒 [**amazon-ads-mena-skill**](https://github.com/a7aadly1987-hub/amazon-ads-mena-skill): Claude skill that runs Amazon Ads for amazon.eg / .sa / .ae sellers: search-term harvesting, Arabic + English negatives, ACoS-capped budgets, deal pricing per ASIN
-- 🟡 [**noon-ads-skill**](https://github.com/a7aadly1987-hub/noon-ads-skill): Claude skill for noon Ads (noon.com UAE / KSA / Egypt): first-price bid math, bidding modes, target harvesting, Arabic + English negatives, budget moves
-- 🔵 [**meta-ads-arabic-skill**](https://github.com/a7aadly1987-hub/meta-ads-arabic-skill): Claude skill for Facebook & Instagram ads in Egypt, KSA and UAE: cash-on-delivery break-even ROAS, dialect-matched Arabic copy, WhatsApp campaigns, Pixel + CAPI checks
-- 🎙️ [**arabic-voice-ready**](https://github.com/a7aadly1987-hub/arabic-voice-ready): Agent Skill + zero-dependency CLI that makes Arabic (Egyptian / MSA) voiceovers sound right in ElevenLabs & TTS: numbers, prices, dates, loanwords
-- 🧒 [**arabic-kids-apps**](https://github.com/a7aadly1987-hub/arabic-kids-apps): six tiny offline Arabic learning apps for kids, each APK under 50 KB
-- 📄 [**arabic-landing-page**](https://github.com/a7aadly1987-hub/arabic-landing-page): free Arabic RTL landing page templates, each with the Claude prompt that builds it
-- 🛍️ [**arabic-woocommerce-expo-store**](https://github.com/a7aadly1987-hub/arabic-woocommerce-expo-store): Arabic RTL mobile store template for WooCommerce (Expo Router): categories, search, cart, cash-on-delivery checkout via the Store API
-- 💰 [**E-commerce Profit Calculator**](https://github.com/a7aadly1987-hub/ecommerce-profit-calculator): Python tool for profit, margin, ROI and break-even price for online sellers
-- 💡 [**Claude Prompts Page**](https://a7aadly1987-hub.github.io/claude/): my collection of practical AI prompts
+- 🛒 [**amazon-ads-mena-skill**](https://github.com/AhmedHendawyAI/amazon-ads-mena-skill): Claude skill that runs Amazon Ads for amazon.eg / .sa / .ae sellers: search-term harvesting, Arabic + English negatives, ACoS-capped budgets, deal pricing per ASIN
+- 🟡 [**noon-ads-skill**](https://github.com/AhmedHendawyAI/noon-ads-skill): Claude skill for noon Ads (noon.com UAE / KSA / Egypt): first-price bid math, bidding modes, target harvesting, Arabic + English negatives, budget moves
+- 🔵 [**meta-ads-arabic-skill**](https://github.com/AhmedHendawyAI/meta-ads-arabic-skill): Claude skill for Facebook & Instagram ads in Egypt, KSA and UAE: cash-on-delivery break-even ROAS, dialect-matched Arabic copy, WhatsApp campaigns, Pixel + CAPI checks
+- 🎙️ [**arabic-voice-ready**](https://github.com/AhmedHendawyAI/arabic-voice-ready): Agent Skill + zero-dependency CLI that makes Arabic (Egyptian / MSA) voiceovers sound right in ElevenLabs & TTS: numbers, prices, dates, loanwords
+- 🧒 [**arabic-kids-apps**](https://github.com/AhmedHendawyAI/arabic-kids-apps): six tiny offline Arabic learning apps for kids, each APK under 50 KB
+- 📄 [**arabic-landing-page**](https://github.com/AhmedHendawyAI/arabic-landing-page): free Arabic RTL landing page templates, each with the Claude prompt that builds it
+- 🛍️ [**arabic-woocommerce-expo-store**](https://github.com/AhmedHendawyAI/arabic-woocommerce-expo-store): Arabic RTL mobile store template for WooCommerce (Expo Router): categories, search, cart, cash-on-delivery checkout via the Store API
+- 💰 [**E-commerce Profit Calculator**](https://github.com/AhmedHendawyAI/ecommerce-profit-calculator): Python tool for profit, margin, ROI and break-even price for online sellers
+- 💡 [**Claude Prompts Page**](https://ahmedhendawyai.github.io/claude/): my collection of practical AI prompts
 
 ## 🧰 Tech stack
 
@@ -108,6 +108,6 @@ for brands and companies in Egypt and Saudi Arabia.
 
 **Need an app, a store, a program or a promo video?** → [Message me on WhatsApp](https://wa.me/201202028373)
 
-![Profile views](https://komarev.com/ghpvc/?username=a7aadly1987-hub&style=flat-square&color=7C5CFF)
+![Profile views](https://komarev.com/ghpvc/?username=AhmedHendawyAI&style=flat-square&color=7C5CFF)
 
 </div>
